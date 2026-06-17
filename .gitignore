@@ -1,0 +1,13 @@
+# JetBrains IDE
+.idea/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Resources for local usage
+.local_res
