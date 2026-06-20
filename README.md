@@ -84,3 +84,44 @@ fast and accurate.
 | **Motor Pool**          | — (Edgerunner + Vehicle cards)                   | core/Edgerunners.md (Claire Russell); modules/Modules.md (Motor Pool Module)         |
 | **Side Gig**            | — (Edgerunner cards)                             | core/Edgerunners.md (Shaitan, Spider Murphy)                                         |
 | **Vehicles Module**     | —                                                | core/Opportunities.md (Vehicle-linked cards); modules/Modules.md (Motor Pool Module) |
+
+---
+
+## Raw File Links
+
+> **For AI use:** This list confirms which raw GitHub URLs actually exist in this repository.
+> When constructing a link to a file, verify it against this list before using it.
+
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/README.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/FAQ.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/ICONS.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/core/Rules.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/core/Components.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/core/Map.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/core/Game-Board.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/core/Gang-Abilities.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/core/Combat-Cards.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/core/Edgerunners.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/core/Opportunities.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/core/Net-Track.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/modules/Modules.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/modules/Single-Player.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/modules/Engrams.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/modules/Fixers.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/modules/Scavengers-Opportunities.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/modules/Vehicles.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/INDEX.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-Tutorial.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-Night-City-Tour.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-The-Cost-of-Success.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-Subtle-Warfare.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-An-Inconvenient-Gift.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-Heist-Plan.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-Reform-Time.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-Net-Protection.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-Land-Grab.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-Motorized-Rage.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/Story-Weapons-Expo.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/components/Policy-Cards.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/components/Behind-the-Curtain-Tile.md
+- https://raw.githubusercontent.com/BG-Knowledge/CP2077-GON-KNOWLEDGE-BASE/main/stories/components/Retaliation-Cards.md
