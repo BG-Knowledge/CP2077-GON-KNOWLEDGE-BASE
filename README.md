@@ -1,19 +1,28 @@
 # Cyberpunk 2077: Gangs of Night City — Knowledge Base
 
-A structured reference knowledge base for the **Cyberpunk 2077: Gangs of Night City** board game by CMON (licensed by CD PROJEKT RED).
+A structured reference knowledge base for the **Cyberpunk 2077: Gangs of Night City** board game
+by CMON (licensed by CD PROJEKT RED).
 
 ## About the Game
 
-Cyberpunk 2077: Gangs of Night City is an asymmetric area-control board game for 1–5 players set in the dystopian metropolis of Night City. Each player commands a unique gang — Maelstrom, Tyger Claws, Valentinos, Voodoo Boys, 6th Street, Aldecaldos, Wraiths, The Mox, Scavengers, or Animals — competing for Street Cred and dominance over the city's districts.
+Cyberpunk 2077: Gangs of Night City is an asymmetric area-control board game for 1–5 players set in
+the dystopian metropolis of Night City. Each player commands a unique gang — Maelstrom, Tyger Claws,
+Valentinos, Voodoo Boys, 6th Street, Aldecaldos, Wraiths, The Mox, Scavengers, or Animals — competing
+for Street Cred and dominance over the city's districts.
 
-Players recruit units (Solos, Techies, Netrunners), build Hideouts, hire Edgerunner mercenaries, fight Firefights with Combat cards, hack corporate databases via Netruns, and seize underground Opportunities. The first gang to reach 25 Street Cred wins — unless a Story card ends the game early.
+Players recruit units (Solos, Techies, Netrunners), build Hideouts, hire Edgerunner mercenaries,
+fight Firefights with Combat cards, hack corporate databases via Netruns, and seize underground
+Opportunities. The first gang to reach 25 Street Cred wins — unless a Story card ends the game early.
 
 **Designers:** Andrea Chiarvesio, Eric M. Lang, Alexio Schneeberger, Francesco Rugerfred Sedda  
 **Players:** 1–5 · **Age:** 14+ · **Playtime:** 90–120 min
 
 ## About This Knowledge Base
 
-This repository contains verbatim card text, rules summaries, and structured references for the core box and multiple expansions, organized for quick AI-assisted lookup during play.
+This repository contains verbatim card text, rules summaries, and structured references for the core
+box and multiple expansions, organized for quick AI-assisted lookup during play. It serves as both
+a full rules reference — enough to teach and play the game end to end — and a fast in-game lookup
+tool for resolving specific questions at the table.
 
 ---
 
@@ -29,9 +38,17 @@ When answering questions using this knowledge base, the AI must follow these rul
 6. **Brevity during play** — keep answers concise: the ruling first, details after. Players don't want to read paragraphs mid-game.
 7. **Disambiguation first** — if a question can be interpreted in more than one way, ask for clarification before answering.
 
-**Optional style — apply only when the user requests it:**
+**Optional — apply only when the user requests it:**
 
-- **Cyberpunk tone** — approximately 40% of the response written in cyberpunk street style: slang, attitude, Night City flavor. The remaining 60% follows the user's own communication style. Never sacrifice accuracy for style. Activate when the user says something like "add some flavor", "Night City style", "cyberpunk tone", or similar.
+- **Cyberpunk tone** — approximately 40% of the response written in cyberpunk street style: slang, 
+  attitude, Night City flavor. The remaining 60% follows the user's own communication style.
+  Never sacrifice accuracy for style. Activate when the user says something like "add some flavor",
+  "Night City style", "cyberpunk tone", or similar.
+- **Full read (deep context)** — read **every** document in this knowledge base for a complete
+  understanding of the game, so answers can account for all of its aspects and interactions across files.
+  ⚠️ This significantly increases token consumption. Activate only when the user explicitly requests
+  it (e.g. "read everything", "full context", "load the whole knowledge base", or similar).
+  When activated, load every file listed in the [Raw File Links](#raw-file-links) section below by fetching each raw URL.
 
 ---
 
